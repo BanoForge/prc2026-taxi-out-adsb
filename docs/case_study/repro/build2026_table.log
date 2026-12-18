@@ -1,0 +1,12 @@
+~/Library/Python/3.9/lib/python/site-packages/dask/dataframe/__init__.py:42: FutureWarning: 
+Dask dataframe query planning is disabled because dask-expr is not installed.
+
+You can install it with `pip install dask[dataframe]` or `conda install dask`.
+This will raise in a future version.
+
+  warnings.warn(msg, FutureWarning)
+2026-01: 150,266 main-lane rows, 31 track files, matched 0.828, stand ok 0.119
+2026-02: 142,838 main-lane rows, 29 track files, matched 0.845, stand ok 0.118
+2026-06: 179,324 main-lane rows, 29 track files, matched 0.755, stand ok 0.132
+2026-07: 189,285 main-lane rows, 32 track files, matched 0.818, stand ok 0.138
+table exit=0

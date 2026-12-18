@@ -49,3 +49,7 @@ reaches too few of its rows to test with two months of tracks; revisit when four
 Exploration, no test (January/July, fallback p1 = the September candidate's held-out prediction, `table_1_7_all.parquet`): 5,373 fallback rows, RMSE 1,756.9; 410 matched to a track (7.6 %), and those
 hold **0.5 %** of the lane's squared error (their RMSE 432.1, median absolute error 156 s). The lane's error sits in the giant records (99th percentile of the label 11,049 s), which no track reaches. Even
 a perfect ADS-B model on the matched rows would be worth under 0.1 s overall, so the lane gets no ADS-B model. More months of tracks do not change the match share, which is set by the missing callsigns.
+
+## Erratum, 29 October 2026 (from the independent review)
+
+Addendum C says a perfect ADS-B model on the 410 matched fallback rows would be worth under 0.1 s overall. From its own figures (410 rows, RMSE 432.1 s, 344,419 rows, all-row RMSE 306.902 s) the removable squared error is 410 x 432.1^2 = 76,551,268 s^2 and the oracle ceiling is 306.902 - sqrt(306.902^2 - 76,551,268 / 344,419) = **0.36 s**, not under 0.1 s. It is an upper bound from rounded inputs, not an achievable gain, and it does not reopen the fallback lane; only the stated size of the ceiling was wrong.

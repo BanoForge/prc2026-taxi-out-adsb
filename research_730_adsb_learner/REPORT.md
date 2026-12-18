@@ -1,5 +1,7 @@
 # The ADS-B model after the competition: what was built, what was tested, what is settled
 
+> **Superseded in part, 30 October 2026.** An independent review (`../docs/case_study/REVIEW_FINDINGS_codex.md`, `../docs/case_study/review_round2/VERIFICATION_codex.md`) narrowed several statements below: the six rules are not one uniform test and their advance timing is not provable from git, the cross-month results are corrector-level tests with indirect base-label exposure, "overfits", "dilutes" and "cannot be fixed with tracks" are interpretations the tests do not isolate, and the fallback oracle ceiling is 0.36 s. Read `../docs/case_study/CASE_STUDY.md` first; this report is kept as the historical record.
+
 State of 24 October 2026. Owner's own project after the PRC Data Challenge 2026 closed on 14 October. Nothing here was uploaded, no leaderboard value was used, and every
 model is free of third-party NM data. Each result below has a pre-registration in this folder (`PREREG_*.md`, with its outcome in a dated addendum), a script (`pilot*_screen.py`)
 and a JSON result in `results/`. The running log is `../experiments.csv`.

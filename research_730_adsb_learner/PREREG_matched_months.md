@@ -33,3 +33,7 @@ Pass: a second 2026 file is built (`final_rebuild_2026_matched.parquet`), identi
 LTFM +4,185 carries it, LEMD +1,130, EGLL +569, LIRF +475, LEBL +221, LSZH +96, EHAM +94, LFPG -78, EDDM -125, EDDF -127. Rules 1, 2, 5, 6 hold; **rules 3 and 4 fail. Verdict: fail.** The current 2026 file stays;
 `build` was not run. Reported: crc32 day folds 191.156; mirror (January/July, matched against the February/June corrector) 203.898 -> 201.134 (+2.76 s), all six rules hold there, but it was registered
 as reported only and does not change the January/July rows, which the current file already corrects with a January/July corrector.
+
+## Erratum, 29 October 2026 (from the independent review)
+
+The sentence "so that a test day's neighbours in time are not in its training set" is too strong: with four contiguous blocks per pair of months, days on either side of a block boundary (for example day 7 and day 8) still lie in different folds and so neighbour training days. Week blocks reduce, not remove, the temporal overlap of day folds. The judged rule and the result are unchanged.

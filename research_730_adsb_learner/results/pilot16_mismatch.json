@@ -1,0 +1,114 @@
+{
+  "prereg": "research_730_adsb_learner/PREREG_mismatch.md",
+  "rows": 339046,
+  "old_base_replay_max_abs_s": 1.8189894035458565e-12,
+  "old_base_rmse": 216.7734634758806,
+  "arms": {
+    "w25": {
+      "weight": 0.25,
+      "new_base_rmse": 215.15298155009464,
+      "serve_A_rmse": 199.58656488214493,
+      "matched_B_rmse": 199.48521989114553,
+      "gain_A_vs_new_base_s": 15.56641666794971,
+      "gain_B_vs_new_base_s": 15.667761658949104,
+      "harm_A_minus_B_rmse_s": 0.10134499099939376,
+      "harm_mse_per_row_95": [
+        3.6344897993016443,
+        79.79154365414588
+      ],
+      "new_base_vs_old_base_s": 1.6204819257859526,
+      "control_rmse": 215.43186968632932,
+      "gain_A_vs_control_s": 15.845304804184394,
+      "per_seed_mse_gain": {
+        "177": 6582.8374457364625,
+        "277": 6569.349744449384
+      },
+      "months": {
+        "1": 6636.171610165375,
+        "7": 6527.114130854685
+      },
+      "without_best_100": 6111.911721282207,
+      "airport_day_bootstrap_95": [
+        5980.256742801757,
+        7227.938849825641
+      ],
+      "airports": {
+        "EDDF": {
+          "rows": 36231,
+          "A_vs_new_base_mse": 10859.371311307465,
+          "B_vs_new_base_mse": 10852.83263797517
+        },
+        "EDDM": {
+          "rows": 26854,
+          "A_vs_new_base_mse": 10513.872884955745,
+          "B_vs_new_base_mse": 10535.537192254915
+        },
+        "EGLL": {
+          "rows": 39744,
+          "A_vs_new_base_mse": 5668.375344876702,
+          "B_vs_new_base_mse": 5678.760387175109
+        },
+        "EHAM": {
+          "rows": 40141,
+          "A_vs_new_base_mse": 12616.873554422878,
+          "B_vs_new_base_mse": 12627.411296247708
+        },
+        "LEBL": {
+          "rows": 28490,
+          "A_vs_new_base_mse": 9227.157048012561,
+          "B_vs_new_base_mse": 9214.914875617656
+        },
+        "LEMD": {
+          "rows": 35019,
+          "A_vs_new_base_mse": 2062.4087498061176,
+          "B_vs_new_base_mse": 2077.9919295327554
+        },
+        "LFPG": {
+          "rows": 38732,
+          "A_vs_new_base_mse": 1267.8420777659092,
+          "B_vs_new_base_mse": 1346.0515774820317
+        },
+        "LIRF": {
+          "rows": 26131,
+          "A_vs_new_base_mse": 5155.392574319539,
+          "B_vs_new_base_mse": 5342.260276545729
+        },
+        "LSZH": {
+          "rows": 21822,
+          "A_vs_new_base_mse": 12077.94434841972,
+          "B_vs_new_base_mse": 12043.195389918983
+        },
+        "LTFM": {
+          "rows": 45882,
+          "A_vs_new_base_mse": -24.65211205061473,
+          "B_vs_new_base_mse": 88.26484569333861
+        }
+      },
+      "rules": {
+        "G0_sequence_base_beats_old_base": true,
+        "1_every_seed_beats_control": true,
+        "2_both_months_positive": true,
+        "3_without_best_100_positive": true,
+        "4_airport_day_interval_above_zero": true,
+        "5_gain_vs_control_at_least_0_3_s": true,
+        "6_A_beats_new_base": true
+      },
+      "verdict_A": "pass",
+      "mismatch": "not material"
+    },
+    "w35": {
+      "weight": 0.35,
+      "new_base_rmse": 214.7298737062825,
+      "serve_A_rmse": 199.22851522865258,
+      "matched_B_rmse": 199.14263033007703,
+      "gain_A_vs_new_base_s": 15.501358477629907,
+      "gain_B_vs_new_base_s": 15.587243376205464,
+      "harm_A_minus_B_rmse_s": 0.08588489857555714,
+      "harm_mse_per_row_95": [
+        -7.802465080501616,
+        78.45836379471834
+      ],
+      "new_base_vs_old_base_s": 2.0435897695981
+    }
+  }
+}
